@@ -15,3 +15,12 @@
 .env*
 Thumbs.db
 Desktop.ini
+/android/bin/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+local.properties
+*.idsig
+*.pem

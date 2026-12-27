@@ -1,0 +1,11 @@
+<resources>
+    <style name="LiveTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">#101318</item>
+        <item name="android:colorAccent">#58E7BC</item>
+        <item name="android:colorPrimary">#192129</item>
+        <item name="android:statusBarColor">#101318</item>
+        <item name="android:navigationBarColor">#101318</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
