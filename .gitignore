@@ -1,0 +1,17 @@
+/bin/
+/obj/
+/.vs/
+/.vscode/
+/.idea/
+*.lnk
+*.exe
+*.dll
+*.ico
+*.pdb
+*.user
+*.log
+*.tmp
+*.zip
+.env*
+Thumbs.db
+Desktop.ini
