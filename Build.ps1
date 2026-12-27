@@ -20,7 +20,7 @@ try {
         & .\IconBuilder.exe
         if ($LASTEXITCODE -ne 0) { throw 'Icon generation failed.' }
     } finally { Pop-Location }
-    & $compiler @options /target:winexe /win32manifest:LiveCount.manifest /win32icon:bin\LiveCount.ico /out:bin\LiveCount.exe @sources
+    & $compiler @options /target:winexe /resource:LICENSE,LiveCount.LICENSE /win32manifest:LiveCount.manifest /win32icon:bin\LiveCount.ico /out:bin\LiveCount.exe @sources
     if ($LASTEXITCODE -ne 0) { throw 'Build failed.' }
     Copy-Item -LiteralPath LICENSE -Destination bin\LICENSE -Force
     Write-Output 'Built bin\LiveCount.exe'
